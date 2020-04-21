@@ -21,6 +21,8 @@
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
+* `artist_id` references `users` table
+
 ### `tracks`
 
 | column name       | data type      | <div align="center"> details </div> |
@@ -28,7 +30,7 @@
 | `id`              | integer        | not null, primary key     |
 | `title`           | string         | not null, indexed         |
 | `album_id`        | integer        | not null, indexed         |
-| `artist_id`       | integer        | not null, indexed         |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
+* `album_id` references `albums` table
