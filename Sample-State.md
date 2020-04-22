@@ -104,5 +104,12 @@
         albumId: 4
       }
     }
+  },
+  ui: {
+    loading: false,
+    darkMode: false
+  },
+  errors: {
+    login: ["We didn't recognize that username. Please try again.", "Incorrect password. Please try again."]
   }
 }
