@@ -1,0 +1,108 @@
+```Javascript
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: "formVfunction",
+        email: "efficient.systern@gmail.com",
+        createdAlbumIds: [1, 4]
+      },
+      2: {
+        id: 2,
+        username: "hamneugene",
+        email: "hamncheese@gmail.com",
+        createdAlbumIds: [2]
+      },
+      3: {
+        id: 3,
+        username: "mamamia2000",
+        email: "coolhandluke7@gmail.com",
+        createdAlbumIds: [3]
+      }
+    },
+    albums: {
+      1: {
+        id: 1,
+        title: "Decision",
+        artistId: 1,
+        songIds: [1, 2, 3, 4]
+      },
+      2: {
+        id: 2,
+        title: "Understanding Creation",
+        artistId: 2,
+        songIds: [5, 6]
+      },
+      3: {
+        id: 3,
+        title: "More Than Five Senses",
+        artistId: 3,
+        songIds: [7, 8, 9]
+      },
+      4: {
+        id: 4,
+        title: "Growing Tenderness",
+        artistId: 1,
+        songIds: [10, 11]
+      }
+    },
+    songs: {
+      1: {
+        id: 1,
+        title: "Detection",
+        albumId: 1
+      },
+      2: {
+        id: 2,
+        title: "Act Quick",
+        albumId: 1
+      },
+      3: {
+        id: 3,
+        title: "Need2Lead",
+        albumId: 1
+      },
+      4: {
+        id: 4,
+        title: "Budding Warmth",
+        albumId: 1
+      },
+      5: {
+        id: 5,
+        title: "Possibility",
+        albumId: 2
+      },
+      6: {
+        id: 6,
+        title: "Discover the Universe",
+        albumId: 2
+      },
+      7: {
+        id: 7,
+        title: "Ever Present",
+        albumId: 3
+      },
+      8: {
+        id: 8,
+        title: "Bump This Tune",
+        albumId: 3
+      },
+      9: {
+        id: 9,
+        title: "Stable",
+        albumId: 3
+      },
+      10: {
+        id: 10,
+        title: "art express",
+        albumId: 4
+      },
+      11: {
+        id: 11,
+        title: "open up!",
+        albumId: 4
+      }
+    }
+  }
+}
