@@ -17,8 +17,9 @@
 |:------------------|:---------------|:--------------------------|
 | `id`              | integer        | not null, primary key     |
 | `title`           | string         | not null, indexed         |
+| `description`     | text           | optional                  |
+| `credits`         | text           | optional                  |
 | `artist_id`       | integer        | not null, indexed, foreign key         |
-| `genre`           | string         | optional                  |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
@@ -30,8 +31,11 @@
 |:------------------|:---------------|:--------------------------|
 | `id`              | integer        | not null, primary key     |
 | `title`           | string         | not null, indexed         |
+| `description`     | text           | optional                  |
+| `credits`         | text           | optional                  |
+| `lyrics`          | text           | optional                  |
 | `artist_id`       | integer        | not null, indexed, foreign key         |
-| `album_id`        | integer        | indexed, foreign key      |
+| `album_id`        | integer        | optional, indexed, foreign key      |
 | `created_at`      | datetime       | not null                  |
 | `updated_at`      | datetime       | not null                  |
 
