@@ -7,21 +7,21 @@
         username: "formVfunction",
         email: "efficient.systern@gmail.com",
         createdAlbumIds: [1, 4],
-        createdTrackIds: []
+        createdSinglesIds: []
       },
       2: {
         id: 2,
         username: "hamneugene",
         email: "hamncheese@gmail.com",
         createdAlbumIds: [2],
-        createdTrackIds: [12]
+        createdSinglesIds: [12]
       },
       3: {
         id: 3,
         username: "mamamia2000",
         email: "coolhandluke7@gmail.com",
         createdAlbumIds: [3],
-        createdTrackIds: []
+        createdSinglesIds: []
       }
     },
     albums: {
