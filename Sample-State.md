@@ -26,28 +26,28 @@
         id: 1,
         title: "Decision",
         artistId: 1,
-        songIds: [1, 2, 3, 4]
+        trackIds: [1, 2, 3, 4]
       },
       2: {
         id: 2,
         title: "Understanding Creation",
         artistId: 2,
-        songIds: [5, 6]
+        trackIds: [5, 6]
       },
       3: {
         id: 3,
         title: "More Than Five Senses",
         artistId: 3,
-        songIds: [7, 8, 9]
+        trackIds: [7, 8, 9]
       },
       4: {
         id: 4,
         title: "Growing Tenderness",
         artistId: 1,
-        songIds: [10, 11]
+        trackIds: [10, 11]
       }
     },
-    songs: {
+    tracks: {
       1: {
         id: 1,
         title: "Detection",
