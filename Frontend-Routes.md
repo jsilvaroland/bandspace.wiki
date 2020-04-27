@@ -1,0 +1,33 @@
+* `Root`
+    * `App`
+        * `NavBar`
+        * `Main`
+        * `Footer`
+***
+* `/`
+    * Splash
+    * SessionForm
+* `/login`
+    * SessionForm
+* `/signup`
+    * SessionForm
+* `/artist_index`
+    * ArtistIndex
+        * ArtistIndexItem
+* `artists/:userId` (is_artist value in DB users table must be true)
+    * ReleasesShow
+        * ReleasesIndex
+            * ReleasesIndexItem
+* `artists/:userId/album/:albumId`
+    * AlbumShow
+        * TrackIndexItem
+* `artists/:userId/track/:trackId`
+    * TrackShow
+* `artists/:userId/edit_album?id=:albumId`
+    * ReleaseForm
+* `artists/:userId/edit_track?id=:trackId`
+    * ReleaseForm
+* `/search`
+    * SearchBar
+    * SearchResIndex
+        * SearchResIndexItem
