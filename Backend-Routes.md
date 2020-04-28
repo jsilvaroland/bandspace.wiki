@@ -7,7 +7,6 @@
 * `PATCH /api/users/:id` - updates information for a particular user
 * `POST /api/users` - signs up user
 ### `session`
-* `GET /api/session` - retrieves information for current session
 * `POST /api/session` - logs in user
 * `DELETE /api/session` - logs out user
 ### `albums`
