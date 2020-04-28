@@ -6,11 +6,8 @@
 ***
 * `/`
     * Splash
-    * SessionForm
-* `/login`
-    * SessionForm
-* `/signup`
-    * SessionForm
+    * Modal
+        * SessionForm
 * `/artist_index`
     * ArtistIndex
         * ArtistIndexItem
