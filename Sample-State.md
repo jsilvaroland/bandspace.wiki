@@ -118,7 +118,7 @@
     darkMode: false
   },
   errors: {
-    login: ["We didn't recognize that username. Please try again.", "Incorrect password. Please try again."]
+    session: ["We didn't recognize that username. Please try again.", "Incorrect password. Please try again."]
   },
   session: { currentUserId: 1 }
 }
