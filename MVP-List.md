@@ -1,4 +1,4 @@
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku (4/28/20)
 ### 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up as either a fan or an artist
 * Users can log in and log out
