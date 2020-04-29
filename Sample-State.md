@@ -6,6 +6,7 @@
         id: 1,
         username: "formVfunction",
         email: "efficient.systern@gmail.com",
+        isArtist: true,
         createdAlbumIds: [1, 4],
         createdSinglesIds: []
       },
@@ -13,6 +14,7 @@
         id: 2,
         username: "hamneugene",
         email: "hamncheese@gmail.com",
+        isArtist: true,
         createdAlbumIds: [2],
         createdSinglesIds: [12]
       },
@@ -20,6 +22,7 @@
         id: 3,
         username: "mamamia2000",
         email: "coolhandluke7@gmail.com",
+        isArtist: true,
         createdAlbumIds: [3],
         createdSinglesIds: []
       }
@@ -120,5 +123,5 @@
   errors: {
     session: ["We didn't recognize that username. Please try again.", "Incorrect password. Please try again."]
   },
-  session: { currentUserId: 1 }
+  session: { id: 1 }
 }
