@@ -48,7 +48,7 @@
       },
       4: {
         id: 4,
-        title: "Growing Tenderness",
+        title: "growing tenderness",
         artistId: 1,
         trackIds: [10, 11]
       }
@@ -57,62 +57,74 @@
       1: {
         id: 1,
         title: "Detection",
-        albumId: 1
+        albumId: 1,
+        artistId: 1
       },
       2: {
         id: 2,
         title: "Act Quick",
-        albumId: 1
+        albumId: 1,
+        artistId: 1
       },
       3: {
         id: 3,
         title: "Need2Lead",
-        albumId: 1
+        albumId: 1,
+        artistId: 1
       },
       4: {
         id: 4,
         title: "Budding Warmth",
-        albumId: 1
+        albumId: 1,
+        artistId: 1
       },
       5: {
         id: 5,
         title: "Possibility",
-        albumId: 2
+        albumId: 2,
+        artistId: 2,
       },
       6: {
         id: 6,
         title: "Discover the Universe",
-        albumId: 2
+        albumId: 2,
+        artistId: 2,
       },
       7: {
         id: 7,
         title: "Ever Present",
-        albumId: 3
+        albumId: 3,
+        artistId: 3
       },
       8: {
         id: 8,
         title: "Bump This Tune",
-        albumId: 3
+        albumId: 3,
+        artistId: 3
       },
       9: {
         id: 9,
         title: "Stable",
-        albumId: 3
+        albumId: 3,
+        artistId: 3
       },
       10: {
         id: 10,
         title: "art express",
-        albumId: 4
+        albumId: 4,
+        artistId: 1
       },
       11: {
         id: 11,
         title: "open up!",
-        albumId: 4
+        albumId: 4,
+        artistId: 1
       },
       12: {
         id: 12,
         title: "Independent",
-        albumId: null
+        albumId: null,
+        artistId: 2
       }
     }
   },
