@@ -20,9 +20,9 @@
         * TrackIndexItem
 * `artists/:userId/track/:trackId`
     * TrackShow
-* `artists/:userId/edit_album?id=:albumId`
+* `artists/:userId/album/:albumId/edit`
     * ReleaseForm
-* `artists/:userId/edit_track?id=:trackId`
+* `artists/:userId/track/:trackId/edit`
     * ReleaseForm
 * `/search`
     * SearchBar
