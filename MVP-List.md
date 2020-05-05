@@ -1,5 +1,5 @@
 ### 1. Hosting on Heroku (4/28/20)
-### 2. New account creation, login, and guest/demo login (2 days)
+### 2. New account creation, login, and guest/demo login (5/3/20)
 * Users can sign up as either a fan or an artist
 * Users can log in and log out
 * Users can use a demo login to try the site
