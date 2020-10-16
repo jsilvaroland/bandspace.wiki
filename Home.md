@@ -1,7 +1,7 @@
 ## Welcome to the Bandspace wiki!
 Bandscape is a clone of the online music platform Bandcamp. 
 
-[Bandspace Live Site](https://bandspace-app.herokuapp.com/)
+[Bandspace Live Site](https://bandspce.herokuapp.com/)
 ## Design Documents
 * [Database Schema](https://github.com/jsilvaroland/bandspace/wiki/Database-Schema)
 * [Sample State](https://github.com/jsilvaroland/bandspace/wiki/Sample-State)
